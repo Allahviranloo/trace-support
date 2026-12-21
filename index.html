@@ -52,20 +52,20 @@
   </details>
 
   <h2 id="shortcuts">Set Up Apple Shortcuts</h2>
-  <p>Use an iPhone with Trace installed and an eligible card in Wallet. Available triggers and fields vary by card and iOS version.</p>
+  <p>Requires iOS 27 or later and payment notifications from Wallet. Keep only one automation for Trace.</p>
   <ol>
-    <li>Open <strong>Shortcuts → Automation</strong> and tap <strong>+</strong> to create an automation.</li>
-    <li>Choose <strong>Transaction</strong>, select your Wallet cards and choose <strong>Run Immediately</strong> if available.</li>
-    <li>Add the <strong>Record Trace Expense</strong> action. For Merchant, select the merchant detail from Shortcut Input. Repeat for Amount using the transaction amount.</li>
-    <li>Set <strong>Currency</strong> to match the transaction. It defaults to CAD. Use separate automations for cards with different currencies if needed.</li>
-    <li>Save the automation. After your next eligible purchase, open and unlock Trace, then check <strong>Activity</strong> for the merchant, amount and currency.</li>
+    <li>In Trace, open <strong>Settings → Wallet Capture</strong>. Enable Shortcuts Capture and select Create Shortcut.</li>
+    <li>In Shortcuts, choose <strong>Edit → Automation → Apps → Notification</strong>. Select only Wallet, leave filters empty, keep Automation on and turn Notify off.</li>
+    <li>Add <strong>Import Wallet Alert in Trace</strong>. Choose Notification → Subtitle for Subtitle and Notification → Body for Body. Do not pass the title.</li>
+    <li>For an unqualified dollar sign, set Dollar Currency to CAD, USD, AUD or MXN in the action. CAD is the default.</li>
+    <li>Save and check Activity after a payment alert. Some alerts lack usable details. Check final charges with your card issuer.</li>
   </ol>
   <p>To stop future captures, disable or delete this automation in Shortcuts.</p>
 
   <h2 id="help">Troubleshooting</h2>
   <details>
     <summary>A Wallet purchase is missing</summary>
-    <p>Open <strong>Settings → Apple Pay Setup Instructions → Check for New Purchases</strong> in Trace. Check that the automation is enabled for the right card and both input fields are mapped. If the trigger or details are unavailable, scan the receipt or enter the expense manually. Check for duplicates before adding it.</p>
+    <p>Open <strong>Settings → Wallet Capture → Check for New Purchases</strong> in Trace. Check that the automation is enabled for Wallet and both input fields are mapped. If the trigger or details are unavailable, scan the receipt or enter the expense manually. Check for duplicates before adding it.</p>
   </details>
   <details>
     <summary>A receipt won’t scan or the total looks wrong</summary>
@@ -81,7 +81,7 @@
   </details>
 
   <h2 id="contact">Contact Support</h2>
-  <p>Trace is operated by Sahand Allahviranlou (individual developer). For help or privacy questions, email <strong>sahand.development@gmail.com</strong>. Please do not send sensitive receipts or financial records.</p>
+  <p>Trace is operated by Sahand Allahviranlou (individual developer). For help or privacy questions, email <strong>REPLACE_WITH_PUBLIC_SUPPORT_EMAIL</strong>. Please do not send sensitive receipts or financial records.</p>
   <p>Include your iOS and Trace versions, what you tried and the error message. Leave out receipts, purchase details, card numbers and passcodes.</p>
 </main>
 <footer>
